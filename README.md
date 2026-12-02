@@ -1,16 +1,17 @@
-## Hi there 👋
+# Ola, son Lester 👋
 
-<!--
-**Retselfernandez/Retselfernandez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Máster na **Universidade de Vigo (ESEI)**. Estou construíndo **Galingo**, unha app para aprender galego A1 con voz local, repetición espazada e funcionamento offline.
 
-Here are some ideas to get you started:
+## Galingo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌐 **Web e demo:** [retselfernandez.github.io/Galingo](https://retselfernandez.github.io/Galingo/)
+- 💻 **Repositorio:** [github.com/Retselfernandez/Galingo](https://github.com/Retselfernandez/Galingo)
+- ⬇️ **Beta Android:** [Descargar APK](https://github.com/Retselfernandez/Galingo/releases/tag/v1.5.1-beta)
+- 📱 **Plataformas:** Android, iOS, macOS, Windows e Web
+- 🎓 **TFM:** Universidade de Vigo · ESEI · 2026
+
+### Que fai
+
+Leccións curtas de galego A1, exercicios multimodais, rachas, XP e un motor de memoria que combina SM-2 co predictor HLR. A voz funciona no dispositivo e o audio nunca se envía a un servidor.
+
+> Aprende galego falando. Sen internet, sen esperas.
