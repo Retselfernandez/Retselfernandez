@@ -2,7 +2,7 @@
 
 ![Galingo](https://raw.githubusercontent.com/Retselfernandez/Galingo/main/docs/assets/social-preview.png)
 
-Estudiante de Máster na **Universidade de Vigo (ESEI)**. Estou construíndo **Galingo**, unha app para aprender galego A1 con voz local, repetición espazada e funcionamento offline.
+**PhD Student at the University of Vigo.** Galingo naceu como o meu TFM do Máster en Enxeñaría Informática (ESEI) e hoxe é un proxecto de aprendizaxe de galego A1 con voz local, repetición espazada e funcionamento offline.
 
 ## Galingo
 
@@ -10,7 +10,7 @@ Estudiante de Máster na **Universidade de Vigo (ESEI)**. Estou construíndo **G
 - 💻 **Repositorio:** [github.com/Retselfernandez/Galingo](https://github.com/Retselfernandez/Galingo)
 - ⬇️ **Beta Android:** [Descargar APK](https://github.com/Retselfernandez/Galingo/releases/tag/v1.5.1-beta)
 - 📱 **Plataformas:** Android, iOS, macOS, Windows e Web
-- 🎓 **TFM:** Universidade de Vigo · ESEI · 2026
+- 🎓 **Orixe:** TFM do Máster · Universidade de Vigo · ESEI · 2026
 
 ### Que fai
 
