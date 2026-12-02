@@ -1,5 +1,7 @@
 # Ola, son Lester 👋
 
+![Galingo](https://raw.githubusercontent.com/Retselfernandez/Galingo/main/docs/assets/social-preview.png)
+
 Estudiante de Máster na **Universidade de Vigo (ESEI)**. Estou construíndo **Galingo**, unha app para aprender galego A1 con voz local, repetición espazada e funcionamento offline.
 
 ## Galingo
